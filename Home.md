@@ -11,6 +11,6 @@ Welcome to the Mohamed wiki!
 
 ##  26/01/16
 
-- Validation diagramme d'utilisation.
+- Validation diagramme cas d'utilisation.
 - Début du diagramme de séquence: Chauffeur (validé) / Gestionnaire (validé) / Timer (validé)
 
