@@ -1,17 +1,16 @@
 Welcome to the Mohamed wiki!
 
-# 21/01/16
+## 21/01/16
 
--Début du UML
--Cas d'utilisation commencé
+- Début du UML
+- Cas d'utilisation commencé
 
-# 25/01/16
+##  25/01/16
 
--Cas d'utilisation terminé
+- Cas d'utilisation terminé
 
-# 26/01/16
+##  26/01/16
 
-Début du diagramme de séquence
+- Validation diagramme d'utilisation.
+- Début du diagramme de séquence: Chauffeur (validé) / Gestionnaire (validé) / Timer (validé)
 
-Chauffeur
-Gestionnaire
