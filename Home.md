@@ -14,3 +14,11 @@ Welcome to the Mohamed wiki!
 - Validation diagramme cas d'utilisation.
 - Début du diagramme de séquence: Chauffeur (validé) / Gestionnaire (validé) / Timer (validé)
 
+##  01/03/16
+
+- interface graphique +login
+- début connexion BDD
+
+##  02/03/16
+
+-connexion BDD + récupération des donées (validé )
